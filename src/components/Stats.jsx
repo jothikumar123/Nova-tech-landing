@@ -1,4 +1,4 @@
-import { projectsData } from "../Data/siteData";
+import { projectsData } from "../data/siteData"
 
 export default function Projects() {
     return (
